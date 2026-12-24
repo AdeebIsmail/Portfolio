@@ -100,9 +100,9 @@ function Books() {
           <div className="space-y-5">
             <section>
               <h2 className="px-2 pt-2 pb-2 text-xl font-bold text-left">
-                current
+                currently reading
               </h2>
-              {renderBooks("current", current)}
+              {renderBooks("currently-reading", current)}
             </section>
             <section>
               <h2 className="px-2 pt-2 pb-2 text-xl font-bold text-left">
