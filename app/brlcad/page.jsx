@@ -98,7 +98,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   user moves camera
                 </text>
@@ -117,7 +117,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   ospray fires rays
                 </text>
@@ -136,7 +136,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   embree narrows candidate geometry
                 </text>
@@ -155,7 +155,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   ray hits BRL-CAD AABB? (brlcadBounds checked)
                 </text>
@@ -171,7 +171,7 @@ function brlcad() {
                   y="225"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="9"
+                  fontSize="10"
                 >
                   yes
                 </text>
@@ -183,7 +183,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   call brlcadIntersect() callback
                 </text>
@@ -202,7 +202,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   traceRay() converts embree ray to BRL-CAD format
                 </text>
@@ -221,7 +221,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   rt_shootray() does exact CSG intersection
                 </text>
@@ -240,7 +240,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   hitCallback writes distance + normal back
                 </text>
@@ -259,7 +259,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   ospray shades pixel using hit info
                 </text>
@@ -278,7 +278,7 @@ function brlcad() {
                   textAnchor="middle"
                   fill="currentColor"
                   stroke="none"
-                  fontSize="11"
+                  fontSize="12"
                 >
                   display updated frame
                 </text>

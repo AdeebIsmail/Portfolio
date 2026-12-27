@@ -36,12 +36,12 @@ export default function Page() {
                     />
                   </svg>
                 </button>
-                <div className="z text-[clamp(0.7rem,3.2vw,0.875rem)] text-right">
+                <div className="z text-[clamp(0.7rem,3.6vw,0.875rem)] text-right">
                   <Link href="/books" className="underline hover:no-underline">
                     books
                   </Link>
                 </div>
-                <div className="z text-[clamp(0.7rem,3.2vw,0.875rem)] text-right">
+                <div className="z text-[clamp(0.7rem,3.6vw,0.875rem)] text-right">
                   <Link href="/biking" className="underline hover:no-underline">
                     biking
                   </Link>
@@ -50,7 +50,7 @@ export default function Page() {
             </div>
 
             <div className="col-span-12">
-              <div className="px-2 pt-1 pb-0 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+              <div className="px-2 pt-1 pb-0 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                 hey@adeebismail.com |{" "}
                 <a
                   href="https://www.linkedin.com/in/adeeb-m-ismail/"
@@ -77,7 +77,7 @@ export default function Page() {
             <div className="col-span-12 space-y-2">
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     software engineer
                   </div>
                   <div className="text-xs whitespace-nowrap flex-shrink-0">
@@ -85,7 +85,7 @@ export default function Page() {
                   </div>
                 </div>
                 <div className="px-2 text-xs italic">toyota north america</div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   full stack development for the enterprise event streaming
                   platform using apache kafka
                 </div>
@@ -93,7 +93,7 @@ export default function Page() {
 
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     software engineer
                   </div>
                   <div className="text-xs whitespace-nowrap flex-shrink-0">
@@ -101,7 +101,7 @@ export default function Page() {
                   </div>
                 </div>
                 <div className="px-2 text-xs italic">lockheed martin</div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   supporting the manufacturing execution system (MES) for the
                   f-35 lightning II program
                 </div>
@@ -109,7 +109,7 @@ export default function Page() {
 
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     undergraduate teaching assistant
                   </div>
                   <div className="text-xs whitespace-nowrap flex-shrink-0">
@@ -117,7 +117,7 @@ export default function Page() {
                   </div>
                 </div>
                 <div className="px-2 text-xs italic">texas a&amp;m</div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   teaching assistant for intro to python (engr 102) and
                   experimental physics lab (engr 216)
                 </div>
@@ -125,7 +125,7 @@ export default function Page() {
 
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     student researcher
                   </div>
                   <div className="text-xs whitespace-nowrap flex-shrink-0">
@@ -133,7 +133,7 @@ export default function Page() {
                   </div>
                 </div>
                 <div className="px-2 text-xs italic">texas a&amp;m</div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   researched windows vulnerabilities and developed dynamic link
                   library (DLL) injection code
                 </div>
@@ -141,7 +141,7 @@ export default function Page() {
 
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     code sensei
                   </div>
                   <div className="text-xs whitespace-nowrap flex-shrink-0">
@@ -149,7 +149,7 @@ export default function Page() {
                   </div>
                 </div>
                 <div className="px-2 text-xs italic">code ninjas</div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   taught programming fundamentals and assisted students across
                   multiple topics
                 </div>
@@ -165,7 +165,7 @@ export default function Page() {
             <div className="col-span-12 space-y-2">
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     BRL-CAD raytracing visualizer
                   </div>
                   <div className="flex-shrink-0">
@@ -182,14 +182,14 @@ export default function Page() {
                   </div>
                 </div>
                 <div className="px-2 text-xs italic">c/c++, intel ospray</div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   tool for visualizing and interacting with BRL-CAD geometry
                   using ray tracing
                 </div>
               </div>
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     goodreads api
                   </div>
                   <div className="flex-shrink-0">
@@ -211,7 +211,7 @@ export default function Page() {
                 <div className="px-2 text-xs italic">
                   python, fastapi, redis
                 </div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   api that fetches goodreads shelf, quote, and activity data
                   with optional redis caching
                 </div>
@@ -219,7 +219,7 @@ export default function Page() {
 
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     route visualizer
                   </div>
                   <div className="flex-shrink-0 flex items-center gap-2">
@@ -260,7 +260,7 @@ export default function Page() {
                 <div className="px-2 text-xs italic">
                   react.js, tailwind css
                 </div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   custom map generator for creating and visualizing biking
                   routes
                 </div>
@@ -268,7 +268,7 @@ export default function Page() {
 
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     e-ink display
                   </div>
                   <div className="flex-shrink-0">
@@ -285,7 +285,7 @@ export default function Page() {
                   </div>
                 </div>
                 <div className="px-2 text-xs italic">python</div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   e-ink display that dynamically displays the song currently
                   playing on spotify
                 </div>
@@ -293,12 +293,12 @@ export default function Page() {
 
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     minimal linux kernel
                   </div>
                 </div>
                 <div className="px-2 text-xs italic">c/c++</div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   operating system with physical and virtual memory, threading,
                   a file system, etc
                 </div>
@@ -306,7 +306,7 @@ export default function Page() {
 
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
-                  <div className="font-medium text-[clamp(0.7rem,3.2vw,0.875rem)] text-left min-w-0">
+                  <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
                     point of sales system
                   </div>
                   <div className="flex-shrink-0">
@@ -325,7 +325,7 @@ export default function Page() {
                 <div className="px-2 text-xs italic">
                   vue.js, express.js, node.js, postgresql
                 </div>
-                <div className="px-2 text-[clamp(0.7rem,3.2vw,0.875rem)] text-left">
+                <div className="px-2 text-[clamp(0.7rem,3.6vw,0.875rem)] text-left">
                   POS system with self-checkout kiosk, cashier terminal, and
                   manager dashboard
                 </div>
