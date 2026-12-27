@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 
 function brlcad() {
@@ -32,11 +33,13 @@ function brlcad() {
             <div className="text-base md:text-[1rem] lg:text-[1.2rem] font-bold text-left">
               BRL-CAD raytracing visualizer
             </div>
-            <img
+            <Image
               src="/gifs/brlcad.gif"
-              height="600"
-              width="600"
+              width={800}
+              height={450}
               alt="Gif of havoc helicopter being rotated around"
+              className="w-full h-auto"
+              unoptimized
             />
 
             <p className="text-sm md:text-[0.85rem] lg:text-[0.9rem] py-1">
@@ -55,7 +58,7 @@ function brlcad() {
                   [1]
                 </Link>
               </sup>{" "}
-              BRL-CAD geometry by integrating with BRL-CAD's built-in ray
+              BRL-CAD geometry by integrating with BRL-CAD&apos;s built-in ray
               tracing function, (<em>rt_shootray()</em>). a custom intel ospray
               <sup id="footnote2">
                 <Link

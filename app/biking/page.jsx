@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 function Biking() {
   return (
@@ -21,9 +22,12 @@ function Biking() {
 
           <div className="space-y-8 px-2">
             <div className="flex flex-col items-center">
-              <img
+              <Image
                 src="/bike_routes/13.63.png"
                 alt="Bike route 1 map showing 13.63 mile route"
+                width={5149}
+                height={2164}
+                sizes="(max-width: 900px) 100vw, 900px"
                 className="w-full max-w-[900px] h-auto"
               />
               <p className="text-sm md:text-[0.9rem] lg:text-[1rem] text-center italic py-2">
@@ -32,9 +36,12 @@ function Biking() {
             </div>
 
             <div className="flex flex-col items-center">
-              <img
+              <Image
                 src="/bike_routes/16.68.png"
                 alt="Bike route 2 map showing 16.68 mile route"
+                width={3747}
+                height={3745}
+                sizes="(max-width: 900px) 100vw, 900px"
                 className="w-full max-w-[900px] h-auto"
               />
               <p className="text-sm md:text-[0.9rem] lg:text-[1rem] text-center italic py-2">
@@ -43,10 +50,13 @@ function Biking() {
             </div>
 
             <div className="flex flex-col items-center">
-              <img
+              <Image
                 src="/bike_routes/20.94.png"
                 alt="Bike route 3 map showing 20.94 mile route"
-                className="w-full max-w-[900px] h-auto "
+                width={2164}
+                height={3848}
+                sizes="(max-width: 900px) 100vw, 900px"
+                className="w-full max-w-[900px] h-auto"
               />
               <p className="text-sm md:text-[0.9rem] lg:text-[1rem] text-center italic py-2">
                 ~20.94 miles
