@@ -43,16 +43,17 @@ function Books() {
     Promise.all([
       loadShelf("currently-reading", setCurrent),
       loadShelf("favorites", setFavorites),
-    ]).then(() => setLoading(false));
+    ]).then(() => {
+      // if the requests were not canceled continue
+      if (!controller.signal.aborted) {
+        setLoading(false);
+      }
+    });
 
     return () => controller.abort();
   }, []);
 
   function renderBooks(shelfName, books) {
-    if (loading) {
-      return;
-    }
-
     if (shelfErrors[shelfName]) {
       return (
         <p className="px-2 py-1 text-sm" role="alert">
@@ -85,10 +86,28 @@ function Books() {
     );
   }
 
+  if (loading) {
+    return (
+      <div
+        className="pointer-events-none fixed inset-0 z-10 flex flex-col items-center justify-center gap-4"
+        aria-busy="true"
+        role="status"
+      >
+        <span
+          aria-hidden="true"
+          className="h-12 w-12 animate-spin rounded-full border-4 border-gray-300 border-t-gray-900 dark:border-gray-700 dark:border-t-white"
+        />
+        <span className="text-base text-gray-900 dark:text-white">
+          Loading books...
+        </span>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-white dark:bg-black text-gray-900 dark:text-white transition-colors">
       <div className="flex flex-col justify-start items-center min-h-screen w-full">
-        <div className="max-w-[600px] mx-auto pt-0 pr-1 pl-1 pb-0 mt-[30px] mb-[60px]">
+        <div className="w-fit mx-auto pt-0 pr-1 pl-1 pb-0 mt-[30px] mb-[60px]">
           <div className="pt-2">
             <Link
               href="/"
@@ -97,6 +116,7 @@ function Books() {
               back
             </Link>
           </div>
+
           <div className="space-y-5">
             <section>
               <h2 className="px-2 pt-2 pb-2 text-xl font-bold text-left">
