@@ -1,10 +1,11 @@
 @import "tailwindcss";
 
-@variant dark (:is(.dark *));
+@custom-variant dark (&:where(.dark, .dark *));
 
 html {
   background-color: #ffffff;
-  font-size: 112.5%;
+  font-size: 115%;
+  scrollbar-gutter: stable;
 }
 
 html.dark {

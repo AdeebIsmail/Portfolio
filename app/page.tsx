@@ -9,10 +9,10 @@ export default function Page() {
   return (
     <div className="min-h-screen bg-white dark:bg-black text-gray-900 dark:text-white transition-colors ">
       <div className="flex flex-col justify-start items-center min-h-screen w-full">
-        <div className="max-w-[600px] mx-auto pt-0 pr-1 pl-1 pb-0 mt-[30px] mb-[60px]">
+        <div className="w-full max-w-[600px] mx-auto pt-0 pr-1 pl-1 pb-0 mt-[30px] mb-[60px]">
           <div className="grid grid-cols-12 items-center">
             <div className="col-span-12 flex flex-row justify-between items-center px-2 pt-2 pb-0">
-              <div className="text-3xl sm:text-[1.4rem] md:text-[1.5rem] lg:text-[2rem] font-bold">
+              <div className="text-[clamp(1rem,7vw,1.5rem)] sm:text-[1.4rem] md:text-[1.5rem] lg:text-[2rem] font-bold whitespace-nowrap">
                 adeeb ismail
               </div>
 
@@ -68,13 +68,10 @@ export default function Page() {
               </div>
             </div>
 
-            <div className="col-span-12">
-              <div className="px-2 pt-6 pb-1 text-base md:text-[1rem] lg:text-[1.2rem] font-bold text-left">
+            <details open className="col-span-12 space-y-2">
+              <summary className="px-2 pt-6 pb-1 text-base md:text-[1rem] lg:text-[1.2rem] font-bold text-left cursor-pointer">
                 experience
-              </div>
-            </div>
-
-            <div className="col-span-12 space-y-2">
+              </summary>
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
                   <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
@@ -154,15 +151,12 @@ export default function Page() {
                   multiple topics
                 </div>
               </div>
-            </div>
+            </details>
 
-            <div className="col-span-12">
-              <div className="px-2 pt-6 pb-1 text-base md:text-[1rem] lg:text-[1.2rem] font-bold text-left">
+            <details className="col-span-12 space-y-2">
+              <summary className="px-2 pt-6 pb-1 text-base md:text-[1rem] lg:text-[1.2rem] font-bold text-left cursor-pointer">
                 projects
-              </div>
-            </div>
-
-            <div className="col-span-12 space-y-2">
+              </summary>
               <div>
                 <div className="flex justify-between items-center px-2 gap-2">
                   <div className="font-medium text-[clamp(0.7rem,3.6vw,0.875rem)] text-left min-w-0">
@@ -330,7 +324,7 @@ export default function Page() {
                   manager dashboard
                 </div>
               </div>
-            </div>
+            </details>
           </div>
         </div>
       </div>
