@@ -86,10 +86,28 @@ function Books() {
     );
   }
 
+  if (loading) {
+    return (
+      <div
+        className="pointer-events-none fixed inset-0 z-10 flex flex-col items-center justify-center gap-4"
+        aria-busy="true"
+        role="status"
+      >
+        <span
+          aria-hidden="true"
+          className="h-12 w-12 animate-spin rounded-full border-4 border-gray-300 border-t-gray-900 dark:border-gray-700 dark:border-t-white"
+        />
+        <span className="text-base text-gray-900 dark:text-white">
+          Loading books...
+        </span>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-white dark:bg-black text-gray-900 dark:text-white transition-colors">
       <div className="flex flex-col justify-start items-center min-h-screen w-full">
-        <div className="w-fit min-w-[min(100%,24rem)] max-w-[600px] mx-auto pt-0 pr-1 pl-1 pb-0 mt-[30px] mb-[60px]">
+        <div className="w-fit mx-auto pt-0 pr-1 pl-1 pb-0 mt-[30px] mb-[60px]">
           <div className="pt-2">
             <Link
               href="/"
@@ -98,34 +116,21 @@ function Books() {
               back
             </Link>
           </div>
-          {loading ? (
-            <div
-              className="pointer-events-none fixed inset-0 z-10 flex flex-col items-center justify-center gap-4"
-              aria-busy="true"
-              role="status"
-            >
-              <span
-                aria-hidden="true"
-                className="h-12 w-12 animate-spin rounded-full border-4 border-gray-300 border-t-gray-900 dark:border-gray-700 dark:border-t-white"
-              />
-              <span className="text-base">Loading books...</span>
-            </div>
-          ) : (
-            <div className="space-y-5">
-              <section>
-                <h2 className="px-2 pt-2 pb-2 text-xl font-bold text-left">
-                  currently reading
-                </h2>
-                {renderBooks("currently-reading", current)}
-              </section>
-              <section>
-                <h2 className="px-2 pt-2 pb-2 text-xl font-bold text-left">
-                  favorites
-                </h2>
-                {renderBooks("favorites", favorites)}
-              </section>
-            </div>
-          )}
+
+          <div className="space-y-5">
+            <section>
+              <h2 className="px-2 pt-2 pb-2 text-xl font-bold text-left">
+                currently reading
+              </h2>
+              {renderBooks("currently-reading", current)}
+            </section>
+            <section>
+              <h2 className="px-2 pt-2 pb-2 text-xl font-bold text-left">
+                favorites
+              </h2>
+              {renderBooks("favorites", favorites)}
+            </section>
+          </div>
         </div>
       </div>
     </div>
