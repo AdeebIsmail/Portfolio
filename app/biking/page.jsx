@@ -49,19 +49,6 @@ function Biking() {
   useEffect(() => {
     if (!selectedRoute) return;
 
-    function closeOnEscape(event) {
-      if (event.key === "Escape") {
-        setSelectedRoute(null);
-      }
-    }
-
-    window.addEventListener("keydown", closeOnEscape);
-    return () => window.removeEventListener("keydown", closeOnEscape);
-  }, [selectedRoute]);
-
-  useEffect(() => {
-    if (!selectedRoute) return;
-
     const body = document.body;
     const scrollPosition = window.scrollY;
     const previousTop = body.style.top;
@@ -110,7 +97,7 @@ function Biking() {
   return (
     <div className="min-h-screen bg-white dark:bg-black text-gray-900 dark:text-white transition-colors">
       <div className="flex flex-col justify-start items-center min-h-screen w-full">
-        <div className="max-w-[1400px] w-full mx-auto pt-0 pr-1 pl-1 pb-0 mt-[30px] mb-[60px]">
+        <div className="mx-auto mb-[60px] mt-[30px] w-full max-w-[40rem] px-4 pb-0">
           <div className="pt-2">
             <Link
               href="/"
@@ -124,9 +111,11 @@ function Biking() {
             bike routes
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6 px-2">
+          <hr className="mt-2 mb-4 border-gray-400 dark:border-gray-100" />
+
+          <div className="space-y-8">
             {routes.map((route) => (
-              <div key={route.id} className="flex flex-col gap-3">
+              <div key={route.id} className="flex flex-col items-start">
                 <button
                   type="button"
                   aria-label={`Enlarge ${route.alt}`}
@@ -136,13 +125,12 @@ function Biking() {
                   <Image
                     src={route.image}
                     alt={route.alt}
-                    width={route.width}
-                    height={route.height}
-                    sizes="(max-width: 639px) 100vw, (max-width: 1279px) 50vw, (max-width: 1400px) 33vw, 450px"
-                    className="absolute inset-0 w-full h-full object-contain"
+                    fill
+                    sizes="(max-width: 40rem) calc(100vw - 2rem), 38rem"
+                    className="object-contain"
                   />
                 </button>
-                <p className="text-sm md:text-[0.9rem] lg:text-[1rem] text-center italic py-2">
+                <p className="w-full py-2 text-center text-sm italic md:text-[0.9rem] lg:text-[1rem]">
                   ~{route.distance} miles
                 </p>
               </div>
@@ -154,6 +142,10 @@ function Biking() {
         <dialog
           ref={dialogRef}
           aria-label={selectedRoute.alt}
+          onCancel={(event) => {
+            event.preventDefault();
+            closeViewer();
+          }}
           className="fixed inset-0 z-50 m-0 h-dvh w-dvw max-h-none max-w-none overflow-hidden border-0 bg-black/90 p-0 text-white backdrop:bg-black/80"
         >
           <div

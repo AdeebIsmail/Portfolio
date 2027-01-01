@@ -67,7 +67,7 @@ function Books() {
         {books.map((book, index) => (
           <div
             key={book.book_url ?? `${book.title}-${index}`}
-            className="px-2 py-1 text-sm md:text-[0.85rem] lg:text-[0.9rem] text-left"
+            className="px-2 py-1 text-sm md:text-[0.85rem] lg:text-[0.9rem]"
           >
             {book.book_url ? (
               <Link
@@ -86,53 +86,57 @@ function Books() {
     );
   }
 
-  if (loading) {
-    return (
-      <div
-        className="pointer-events-none fixed inset-0 z-10 flex flex-col items-center justify-center gap-4"
-        aria-busy="true"
-        role="status"
-      >
-        <span
-          aria-hidden="true"
-          className="h-12 w-12 animate-spin rounded-full border-4 border-gray-300 border-t-gray-900 dark:border-gray-700 dark:border-t-white"
-        />
-        <span className="text-base text-gray-900 dark:text-white">
-          Loading books...
-        </span>
-      </div>
-    );
-  }
-
   return (
     <div className="min-h-screen bg-white dark:bg-black text-gray-900 dark:text-white transition-colors">
-      <div className="flex flex-col justify-start items-center min-h-screen w-full">
-        <div className="w-fit mx-auto pt-0 pr-1 pl-1 pb-0 mt-[30px] mb-[60px]">
+      <div className="flex min-h-screen w-full flex-col items-center justify-start">
+        <div className="mx-auto mb-[60px] mt-[30px] w-full max-w-[40rem] px-4 pb-0">
           <div className="pt-2">
             <Link
               href="/"
-              className="px-2 underline hover:no-underline text-sm md:text-[0.80rem] lg:text-[0.85rem] text-left"
+              className="px-2 text-left text-sm underline hover:no-underline md:text-[0.80rem] lg:text-[0.85rem]"
             >
               back
             </Link>
           </div>
-
-          <div className="space-y-5">
-            <section>
-              <h2 className="px-2 pt-2 pb-2 text-xl font-bold text-left">
-                currently reading
-              </h2>
-              {renderBooks("currently-reading", current)}
-            </section>
-            <section>
-              <h2 className="px-2 pt-2 pb-2 text-xl font-bold text-left">
-                favorites
-              </h2>
-              {renderBooks("favorites", favorites)}
-            </section>
+          <h1 className="px-2 pt-4 pb-2 text-2xl font-bold text-left ">
+            books
+          </h1>
+          <hr className="mt-4 mb-1 border-gray-400 dark:border-gray-100" />
+          <div class="divide-y divide-gray-900">
+            {!loading && (
+              <div className="mx-auto w-full max-w-full space-y-5">
+                <section>
+                  <h2 className="px-2 pt-2 pb-2 text-xl font-bold">
+                    currently reading
+                  </h2>
+                  {renderBooks("currently-reading", current)}
+                </section>
+                <section>
+                  <h2 className="px-2 pt-2 pb-2 text-xl font-bold">
+                    favorites
+                  </h2>
+                  {renderBooks("favorites", favorites)}
+                </section>
+              </div>
+            )}
           </div>
         </div>
       </div>
+      {loading && (
+        <div
+          className="pointer-events-none fixed inset-0 z-10 flex flex-col items-center justify-center gap-4"
+          aria-busy="true"
+          role="status"
+        >
+          <span
+            aria-hidden="true"
+            className="h-12 w-12 animate-spin rounded-full border-4 border-gray-300 border-t-gray-900 dark:border-gray-700 dark:border-t-white"
+          />
+          <span className="text-base text-gray-900 dark:text-white">
+            Loading books...
+          </span>
+        </div>
+      )}
     </div>
   );
 }
